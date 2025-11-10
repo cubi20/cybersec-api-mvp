@@ -4,7 +4,7 @@ API REST demo de ciberseguridad.
  Incluye autenticación JWT, rate-limiting, validaciones con Zod, logging mínimo y documentación Swagger.
 
 ## Requisitos
-- Node.js 18+
+- Node.js
 
 ## Instalar y correr
 ```bash
