@@ -1,0 +1,26 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "CyberSec API",
+    "version": "1.0.0",
+    "description": "API REST demo de ciberseguridad (incidentes/alertas)"
+  },
+  "paths": {
+    "/health": { "get": { "summary": "Healthcheck", "responses": { "200": {"description": "OK"} } } },
+    "/auth/register": { "post": { "summary": "Registrar usuario", "responses": { "201": {"description": "Created"} } } },
+    "/auth/login": { "post": { "summary": "Login", "responses": { "200": {"description": "OK"} } } },
+    "/incidents": {
+      "get": { "summary": "Listar incidentes", "responses": { "200": {"description": "OK"} } },
+      "post": { "summary": "Crear incidente (JWT)", "responses": { "201": {"description": "Created"}, "401": {"description": "Unauthorized"} } }
+    },
+    "/incidents/{id}": {
+      "get": { "summary": "Detalle incidente", "parameters": [{"name":"id","in":"path","required":true,"schema":{"type":"integer"}}], "responses": { "200": {"description": "OK"}, "404": {"description": "Not found"} } },
+      "patch": { "summary": "Actualizar (JWT)", "responses": { "200": {"description": "OK"}, "401": {"description": "Unauthorized"} } },
+      "delete": { "summary": "Borrar (JWT)", "responses": { "204": {"description": "No Content"}, "401": {"description": "Unauthorized"} } }
+    },
+    "/alerts": {
+      "get": { "summary": "Listar alertas", "responses": { "200": {"description": "OK"} } },
+      "post": { "summary": "Generar alerta (JWT)", "responses": { "201": {"description": "Created"}, "401": {"description": "Unauthorized"} } }
+    }
+  }
+}
