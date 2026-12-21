@@ -1,7 +1,8 @@
 {
   "name": "cybersec-api",
   "version": "1.0.0",
-  "description": "API REST de Ciberseguridad (Express, JWT, Swagger, OWASP) – Portfolio de Luis",
+  "description": "Incident-tracking REST API (SOC simulator) with JWT, Zod, Helmet and rate limiting",
+  "author": "Agustín Idoyaga Molina",
   "main": "src/server.js",
   "type": "module",
   "scripts": {
